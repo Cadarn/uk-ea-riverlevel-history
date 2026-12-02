@@ -37082,14 +37082,40 @@
     },
     {
       "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/L2105",
-      "RLOIid": "8121",
+      "RLOIid": [
+        "10485",
+        "8121"
+      ],
       "catchmentName": "Swale, Ure, Nidd and Upper Ouse",
-      "dateOpened": "2000-08-14",
-      "easting": 434789,
-      "label": "Knaresborough",
-      "lat": 54.008443,
-      "long": -1.47066,
+      "dateOpened": [
+        "2000-08-14",
+        "2026-11-30"
+      ],
+      "easting": [
+        434430,
+        434789
+      ],
+      "label": [
+        "Knaresborough",
+        "Knaresborough Temporary"
+      ],
+      "lat": [
+        54.008443,
+        54.009303
+      ],
+      "long": [
+        -1.47066,
+        -1.476127
+      ],
       "measures": [
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/L2105-level-1-i-15_min-m",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 900,
+          "qualifier": "1",
+          "unitName": "m"
+        },
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/L2105-level-stage-i-15_min-m",
           "parameter": "level",
@@ -37099,13 +37125,22 @@
           "unitName": "m"
         }
       ],
-      "northing": 457067,
+      "northing": [
+        457067,
+        457160
+      ],
       "notation": "L2105",
       "riverName": "River Nidd",
       "stageScale": "http://environment.data.gov.uk/flood-monitoring/id/stations/L2105/stageScale",
       "stationReference": "L2105",
-      "status": "http://environment.data.gov.uk/flood-monitoring/def/core/statusSuspended",
-      "town": "Knaresborough",
+      "status": [
+        "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive",
+        "http://environment.data.gov.uk/flood-monitoring/def/core/statusSuspended"
+      ],
+      "town": [
+        "Knaresborough",
+        "Knaresborough Temporary"
+      ],
       "wiskiID": "L2105"
     },
     {
@@ -40476,6 +40511,14 @@
           "period": 900,
           "qualifier": "Stage",
           "unitName": "m"
+        },
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/L3206-level-stage-i-15_min-mAOD",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 900,
+          "qualifier": "Stage",
+          "unitName": "mAOD"
         }
       ],
       "northing": 429672,
@@ -68217,14 +68260,6 @@
       "label": "SERRINGTON GW DNP3",
       "measures": [
         {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/43194-level-groundwater-i-15_min-m",
-          "parameter": "level",
-          "parameterName": "Water Level",
-          "period": 900,
-          "qualifier": "Groundwater",
-          "unitName": "m"
-        },
-        {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/43194-level-groundwater-i-15_min-mAOD",
           "parameter": "level",
           "parameterName": "Water Level",
@@ -71380,14 +71415,6 @@
           "period": 900,
           "qualifier": "Stage",
           "unitName": "m"
-        },
-        {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E1413-level-stage-i-15_min-mAOD",
-          "parameter": "level",
-          "parameterName": "Water Level",
-          "period": 900,
-          "qualifier": "Stage",
-          "unitName": "mAOD"
         }
       ],
       "northing": 295300,
@@ -71891,14 +71918,6 @@
           "period": 900,
           "qualifier": "Stage",
           "unitName": "Ml/d"
-        },
-        {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E2834-flow-stage-i-15_min-m3_s",
-          "parameter": "flow",
-          "parameterName": "Flow",
-          "period": 900,
-          "qualifier": "Stage",
-          "unitName": "m3/s"
         }
       ],
       "northing": 310741,
@@ -74693,14 +74712,6 @@
           "period": 900,
           "qualifier": "Stage",
           "unitName": "Ml/d"
-        },
-        {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E1097-flow-stage-i-15_min-l_s",
-          "parameter": "flow",
-          "parameterName": "Flow",
-          "period": 900,
-          "qualifier": "Stage",
-          "unitName": "l/s"
         }
       ],
       "northing": 259587,
@@ -79156,7 +79167,7 @@
       "dateOpened": "1996-03-31",
       "easting": 509998,
       "gridReference": "TA0999829679",
-      "label": "Hull High Flaggs, Lincoln Street",
+      "label": "Hull High Flags, Lincoln Street",
       "lat": 53.751865,
       "long": -0.333266,
       "measures": [
@@ -79662,28 +79673,12 @@
       "label": "CHESCOMBE FARM GW",
       "measures": [
         {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/43181-level-groundwater-i-15_min-m",
-          "parameter": "level",
-          "parameterName": "Water Level",
-          "period": 900,
-          "qualifier": "Groundwater",
-          "unitName": "m"
-        },
-        {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/43181-level-groundwater-i-15_min-mAOD",
           "parameter": "level",
           "parameterName": "Water Level",
           "period": 900,
           "qualifier": "Groundwater",
           "unitName": "mAOD"
-        },
-        {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/43181-level-groundwater-i-15_min-mASD",
-          "parameter": "level",
-          "parameterName": "Water Level",
-          "period": 900,
-          "qualifier": "Groundwater",
-          "unitName": "mASD"
         }
       ],
       "notation": "43181",
@@ -80698,14 +80693,6 @@
           "period": 900,
           "qualifier": "Downstream Stage",
           "unitName": "m"
-        },
-        {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E4218-level-downstage-i-15_min-mAOD",
-          "parameter": "level",
-          "parameterName": "Water Level",
-          "period": 900,
-          "qualifier": "Downstream Stage",
-          "unitName": "mAOD"
         }
       ],
       "northing": 345894,
@@ -80923,6 +80910,14 @@
       "gridReference": "SU7714",
       "label": "COMPTON GWL",
       "measures": [
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E11070-level-groundwater-i-15_min-mAOD",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 900,
+          "qualifier": "Groundwater",
+          "unitName": "mAOD"
+        },
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E11070-level-groundwater-i-1_h-mAOD",
           "parameter": "level",
@@ -82301,14 +82296,6 @@
       "gridReference": "SJ4319",
       "label": "Frankbrook ABH",
       "measures": [
-        {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/26119-flow-1-i-1_h-Ml_d",
-          "parameter": "flow",
-          "parameterName": "Flow",
-          "period": 3600,
-          "qualifier": "1",
-          "unitName": "Ml/d"
-        },
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/26119-level-groundwater-i-1_h-mBDAT",
           "parameter": "level",
@@ -83781,14 +83768,6 @@
       "gridReference": "TL1522",
       "label": "Lilley Bottom OBH",
       "measures": [
-        {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/TL12_122-level-groundwater-i-1_h----",
-          "parameter": "level",
-          "parameterName": "Water Level",
-          "period": 3600,
-          "qualifier": "Groundwater",
-          "unitName": "---"
-        },
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/TL12_122-level-groundwater-i-1_h-mAOD",
           "parameter": "level",
@@ -88902,6 +88881,7 @@
       "RLOIid": "8380",
       "catchmentName": "Hull and East Riding",
       "dateOpened": "1996-03-30",
+      "datumOffset": -0.158,
       "easting": 506211,
       "gridReference": "TA0621147044",
       "label": "Wilfholme PS",
@@ -100664,14 +100644,6 @@
           "period": 900,
           "qualifier": "Tipping Bucket Raingauge",
           "unitName": "mm"
-        },
-        {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/077256-rainfall-tipping_bucket_raingauge-t-15_min-mm",
-          "parameter": "rainfall",
-          "parameterName": "Rainfall",
-          "period": 900,
-          "qualifier": "Tipping Bucket Raingauge",
-          "unitName": "mm"
         }
       ],
       "northing": 433550,
@@ -104741,14 +104713,6 @@
       "measures": [
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/068762-rainfall-tipping_bucket_raingauge-i-15_min-mm",
-          "parameter": "rainfall",
-          "parameterName": "Rainfall",
-          "period": 900,
-          "qualifier": "Tipping Bucket Raingauge",
-          "unitName": "mm"
-        },
-        {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/068762-rainfall-tipping_bucket_raingauge-t-15_min-mm",
           "parameter": "rainfall",
           "parameterName": "Rainfall",
           "period": 900,
@@ -118298,6 +118262,14 @@
       "gridReference": "SU8716",
       "label": "Cocking Hoefield Lane GWL",
       "measures": [
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2826SO-level-groundwater-Event-1_h-mAOD",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 3600,
+          "qualifier": "Groundwater",
+          "unitName": "mAOD"
+        },
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2826SO-level-groundwater-i-1_h-mAOD",
           "parameter": "level",
