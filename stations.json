@@ -62154,11 +62154,14 @@
     },
     {
       "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/692717",
-      "easting": 380950,
-      "gridReference": "SJ809925",
-      "label": "Sale Ees",
-      "lat": 53.429377,
-      "long": -2.288164,
+      "RLOIid": "10480",
+      "catchmentName": "Lower Mersey",
+      "dateOpened": "2001-02-16",
+      "easting": 380960,
+      "gridReference": "SJ8096092744",
+      "label": "Sale Ees Gates",
+      "lat": 53.431122,
+      "long": -2.288025,
       "measures": [
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/692717-level-logged-i-15_min-m",
@@ -62177,9 +62180,14 @@
           "unitName": "m"
         }
       ],
-      "northing": 392550,
+      "northing": 392744,
       "notation": "692717",
-      "stationReference": "692717"
+      "riverName": "River Mersey",
+      "stageScale": "http://environment.data.gov.uk/flood-monitoring/id/stations/692717/stageScale",
+      "stationReference": "692717",
+      "status": "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive",
+      "town": "Sale (Greater Manchester)",
+      "wiskiID": "692718"
     },
     {
       "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/431100",
@@ -63058,11 +63066,14 @@
     },
     {
       "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/690340",
-      "easting": 367350,
-      "gridReference": "SD673003",
-      "label": "Penleach",
-      "lat": 53.498815,
-      "long": -2.493652,
+      "RLOIid": "9643",
+      "catchmentName": "Lower Mersey",
+      "dateOpened": "2003-06-20",
+      "easting": 367416,
+      "gridReference": "SD6741600388",
+      "label": "Pen Leach, Leigh",
+      "lat": 53.499161,
+      "long": -2.492661,
       "measures": [
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/690340-level-stage-i-15_min-m",
@@ -63073,9 +63084,14 @@
           "unitName": "m"
         }
       ],
-      "northing": 400350,
+      "northing": 400388,
       "notation": "690340",
-      "stationReference": "690340"
+      "riverName": "Pen Leach Brook",
+      "stageScale": "http://environment.data.gov.uk/flood-monitoring/id/stations/690340/stageScale",
+      "stationReference": "690340",
+      "status": "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive",
+      "town": "Leigh",
+      "wiskiID": "693028"
     },
     {
       "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/692510",
@@ -66310,18 +66326,10 @@
       "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/4387TH",
       "easting": 541335,
       "gridReference": "TQ41337451",
-      "label": "Eltham Palace Road FD",
+      "label": "Eltham Palace Road FWS",
       "lat": 51.45198,
       "long": 0.032669,
       "measures": [
-        {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/4387TH-level-stage-i-15_min-mAOD",
-          "parameter": "level",
-          "parameterName": "Water Level",
-          "period": 900,
-          "qualifier": "Stage",
-          "unitName": "mAOD"
-        },
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/4387TH-level-stage-i-15_min-mASD",
           "parameter": "level",
@@ -75846,12 +75854,12 @@
       "label": "WICKHAM SKEITH RRB",
       "measures": [
         {
-          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E23341-level-groundwater-i-15_min-m",
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E23341-level-groundwater-i-15_min-mASD",
           "parameter": "level",
           "parameterName": "Water Level",
           "period": 900,
           "qualifier": "Groundwater",
-          "unitName": "m"
+          "unitName": "mASD"
         }
       ],
       "notation": "E23341",
@@ -80936,6 +80944,14 @@
       "label": "COMPTON GWL",
       "measures": [
         {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E11070-level-groundwater-i-15_min-mAOD",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 900,
+          "qualifier": "Groundwater",
+          "unitName": "mAOD"
+        },
+        {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/E11070-level-groundwater-i-1_h-mAOD",
           "parameter": "level",
           "parameterName": "Water Level",
@@ -81206,6 +81222,14 @@
       "gridReference": "SU4578",
       "label": "Gibbet Cottage OBH",
       "measures": [
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/SU47_141-level-groundwater-i-1_h----",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 3600,
+          "qualifier": "Groundwater",
+          "unitName": "---"
+        },
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/SU47_141-level-groundwater-i-1_h-mAOD",
           "parameter": "level",
@@ -83213,6 +83237,14 @@
           "period": 3600,
           "qualifier": "Groundwater",
           "unitName": "---"
+        },
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/1903-level-groundwater-i-1_h-mBDAT",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 3600,
+          "qualifier": "Groundwater",
+          "unitName": "mBDAT"
         }
       ],
       "notation": "1903",
@@ -83513,6 +83545,14 @@
           "period": 900,
           "qualifier": "Groundwater",
           "unitName": "---"
+        },
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/1023-level-groundwater-i-15_min-mBDAT",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 900,
+          "qualifier": "Groundwater",
+          "unitName": "mBDAT"
         }
       ],
       "notation": "1023",
@@ -83717,6 +83757,14 @@
           "period": 3600,
           "qualifier": "Groundwater",
           "unitName": "---"
+        },
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/1911-level-groundwater-i-1_h-mBDAT",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 3600,
+          "qualifier": "Groundwater",
+          "unitName": "mBDAT"
         }
       ],
       "notation": "1911",
@@ -83751,6 +83799,14 @@
           "period": 900,
           "qualifier": "Groundwater",
           "unitName": "---"
+        },
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/1913-level-groundwater-i-15_min-mBDAT",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 900,
+          "qualifier": "Groundwater",
+          "unitName": "mBDAT"
         }
       ],
       "notation": "1913",
@@ -84519,6 +84575,14 @@
           "period": 3600,
           "qualifier": "Groundwater",
           "unitName": "---"
+        },
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/1926-level-groundwater-i-1_h-mBDAT",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 3600,
+          "qualifier": "Groundwater",
+          "unitName": "mBDAT"
         }
       ],
       "notation": "1926",
@@ -84980,6 +85044,14 @@
       "label": "West Horsley Place OBH",
       "measures": [
         {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/TQ05_12-level-groundwater-i-1_h----",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 3600,
+          "qualifier": "Groundwater",
+          "unitName": "---"
+        },
+        {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/TQ05_12-level-groundwater-i-1_h-mAOD",
           "parameter": "level",
           "parameterName": "Water Level",
@@ -85235,6 +85307,14 @@
           "period": 3600,
           "qualifier": "Groundwater",
           "unitName": "---"
+        },
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/1910-level-groundwater-i-1_h-mBDAT",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 3600,
+          "qualifier": "Groundwater",
+          "unitName": "mBDAT"
         }
       ],
       "notation": "1910",
@@ -85286,6 +85366,14 @@
           "period": 900,
           "qualifier": "Groundwater",
           "unitName": "---"
+        },
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/5912-level-groundwater-i-15_min-mBDAT",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 900,
+          "qualifier": "Groundwater",
+          "unitName": "mBDAT"
         }
       ],
       "notation": "5912",
@@ -85639,6 +85727,14 @@
       "gridReference": "SU1095",
       "label": "Down Ampney OBH",
       "measures": [
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/SU19_70-level-groundwater-i-1_h-m",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 3600,
+          "qualifier": "Groundwater",
+          "unitName": "m"
+        },
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/SU19_70-level-groundwater-i-1_h-mAOD",
           "parameter": "level",
@@ -118240,6 +118336,14 @@
       "label": "Cocking Hoefield Lane GWL",
       "measures": [
         {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2826SO-level-groundwater-Event-1_h-mAOD",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 3600,
+          "qualifier": "Groundwater",
+          "unitName": "mAOD"
+        },
+        {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/2826SO-level-groundwater-i-1_h-mAOD",
           "parameter": "level",
           "parameterName": "Water Level",
@@ -134051,6 +134155,14 @@
           "period": 900,
           "qualifier": "Tidal Level",
           "unitName": "mAOD"
+        },
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/SE71739-level-tidal_level-i-15_min-m",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 900,
+          "qualifier": "Tidal Level",
+          "unitName": "m"
         }
       ],
       "northing": 100040,
@@ -139976,25 +140088,6 @@
       "stationReference": "SU65_21"
     },
     {
-      "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/693028",
-      "RLOIid": "9643",
-      "catchmentName": "Lower Mersey",
-      "dateOpened": "2003-06-20",
-      "easting": 367416,
-      "gridReference": "SD6741600388",
-      "label": "Pen Leach, Leigh",
-      "lat": 53.499161,
-      "long": -2.492661,
-      "northing": 400388,
-      "notation": "693028",
-      "riverName": "Pen Leach Brook",
-      "stageScale": "http://environment.data.gov.uk/flood-monitoring/id/stations/693028/stageScale",
-      "stationReference": "693028",
-      "status": "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive",
-      "town": "Leigh",
-      "wiskiID": "693028"
-    },
-    {
       "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/E47518",
       "RLOIid": "9650",
       "catchmentName": "Upper and Bedford Ouse",
@@ -143062,25 +143155,6 @@
       "stationReference": "8483SE"
     },
     {
-      "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/692718",
-      "RLOIid": "10480",
-      "catchmentName": "Lower Mersey",
-      "dateOpened": "2001-02-16",
-      "easting": 380960,
-      "gridReference": "SJ8096092744",
-      "label": "Sale Ees Gates",
-      "lat": 53.431122,
-      "long": -2.288025,
-      "northing": 392744,
-      "notation": "692718",
-      "riverName": "River Mersey",
-      "stageScale": "http://environment.data.gov.uk/flood-monitoring/id/stations/692718/stageScale",
-      "stationReference": "692718",
-      "status": "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive",
-      "town": "Sale (Greater Manchester)",
-      "wiskiID": "692718"
-    },
-    {
       "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/169228",
       "easting": 471250,
       "gridReference": "SP712357",
@@ -143570,7 +143644,7 @@
     {
       "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/795530",
       "gridReference": "TL4412",
-      "label": "Gilston Pye Corner",
+      "label": "Harlow OBH",
       "measures": [
         {
           "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/795530-level-groundwater-i-1_h-mAOD",
@@ -144313,6 +144387,23 @@
       ],
       "notation": "560",
       "stationReference": "560"
+    },
+    {
+      "@id": "http://environment.data.gov.uk/flood-monitoring/id/stations/90191113",
+      "gridReference": "ST9817",
+      "label": "MARKET ROAD FARM DNP3",
+      "measures": [
+        {
+          "@id": "http://environment.data.gov.uk/flood-monitoring/id/measures/90191113-level-groundwater-i-15_min-mAOD",
+          "parameter": "level",
+          "parameterName": "Water Level",
+          "period": 900,
+          "qualifier": "Groundwater",
+          "unitName": "mAOD"
+        }
+      ],
+      "notation": "90191113",
+      "stationReference": "90191113"
     }
   ]
 }
